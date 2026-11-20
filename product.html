@@ -5,10 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Product — Spine & Spirit</title>
   <meta name="description" content="Premium rebound Bible — handcrafted from select materials.">
+  <link rel="canonical" href="https://techmore.github.io/spine-and-spirit/product.html">
+  <meta name="theme-color" content="#1A0F0A">
+  <meta property="og:site_name" content="Spine &amp; Spirit">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Product — Spine & Spirit">
+  <meta property="og:description" content="Premium rebound Bible — handcrafted from select materials.">
+  <meta property="og:url" content="https://techmore.github.io/spine-and-spirit/product.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Product — Spine & Spirit">
+  <meta name="twitter:description" content="Premium rebound Bible — handcrafted from select materials.">
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 </head>
 <body>
+
+  <a href="#main" class="skip-link">Skip to content</a>
 
   <header class="site-header">
     <div class="header-inner">
@@ -17,21 +29,22 @@
         Spine &amp; <span>Spirit</span>
       </a>
       <nav>
-        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M3 6h18M3 12h18M3 18h18"/>
           </svg>
         </button>
-        <ul class="nav-links">
+        <ul class="nav-links" id="primary-nav">
           <li><a href="/spine-and-spirit/">Home</a></li>
           <li><a href="/spine-and-spirit/shop.html">Shop</a></li>
           <li><a href="/spine-and-spirit/about.html">About</a></li>
+          <li><a href="/spine-and-spirit/contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <section class="product-detail" id="product-detail">
+  <section class="product-detail" id="main">
     <div class="container">
       <div id="product-content">
         <!-- Rendered by JS -->
@@ -59,23 +72,17 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Learn</h4>
+          <h4>Studio</h4>
           <ul>
             <li><a href="/spine-and-spirit/about.html">About Us</a></li>
             <li><a href="/spine-and-spirit/about.html#process">Our Process</a></li>
-            <li><a href="/spine-and-spirit/guide/">Resources</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Account</h4>
-          <ul>
-            <li><a href="#">My Orders</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="/spine-and-spirit/contact.html">Contact</a></li>
+            <li><a href="mailto:sdolbec1@gmail.com">Email Us</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2024 Spine &amp; Spirit. All rights reserved.</span>
+        <span>&copy; 2026 Spine &amp; Spirit. All rights reserved.</span>
         <span>Crafted with care in the USA</span>
       </div>
     </div>
@@ -102,6 +109,11 @@
       }
 
       document.title = product.title + ' — Spine & Spirit';
+
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) {
+        metaDesc.setAttribute('content', product.description);
+      }
 
       const specRows = Object.entries(product.specs).map(function(kv) {
         return '<div class="product-spec">' +
@@ -131,9 +143,10 @@
         '</div>' +
         '<div class="product-specs">' + specRows + '</div>' +
         '<div class="product-actions">' +
-        '<a href="#" class="btn btn-primary" onclick="alert(\'PayPal purchase link coming soon. This product is $' + product.price.toFixed(2) + '. We will notify you when ordering is live.\'); return false;">Add to Cart</a>' +
+        '<a href="/spine-and-spirit/contact.html?bible=' + encodeURIComponent(product.id) + '" class="btn btn-primary">Commission This Bible</a>' +
         '<a href="/spine-and-spirit/shop.html" class="btn btn-secondary">Back to Shop</a>' +
         '</div>' +
+        '<p class="product-note">Made to order. Send a request and we will confirm the materials, final price, and timeline before any work begins.</p>' +
         '</div>' +
         '</div>';
     })();

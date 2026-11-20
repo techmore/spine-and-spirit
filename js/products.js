@@ -9,7 +9,6 @@ const PRODUCTS = [
     title: 'Heritage Bible — Rebound Edition',
     subtitle: 'Premium Goatskin, Gilt Edges',
     baseBible: 'ESV Heritage Bible',
-    baseCost: 18.50,
     description: 'The ESV Heritage Bible, cherished for its classic layout and readable type, reimagined in a premium goatskin cover. Our most popular rebind combines traditional craftsmanship with durable materials built to last a lifetime.',
     specs: {
       'Cover': 'Premium Goatskin (Brown)',
@@ -34,7 +33,6 @@ const PRODUCTS = [
     title: 'Insight Wide Margin — Rebound Edition',
     subtitle: 'Burgundy Calfskin, Journaling Layout',
     baseBible: 'NIV Insight Wide Margin',
-    baseCost: 14.50,
     description: 'The NIV Insight Wide Margin Bible is the perfect canvas for note-takers and journalers. Our rebind opens completely flat and adds a luxurious burgundy calfskin cover with ample space for margin annotations.',
     specs: {
       'Cover': 'Burgundy Calfskin',
@@ -59,7 +57,6 @@ const PRODUCTS = [
     title: 'Giant Print Reference — Rebound Edition',
     subtitle: 'Black Goatskin, Giant Print',
     baseBible: 'LSB Giant Print Reference Bible',
-    baseCost: 22.00,
     description: 'For those who prefer larger text without sacrificing portability, the LSB Giant Print rebound offers exceptional readability. The black goatskin cover with subtle grain gives it a distinguished, understated elegance.',
     specs: {
       'Cover': 'Black Goatskin (French Grain)',
@@ -84,7 +81,6 @@ const PRODUCTS = [
     title: 'Thinline Reference — Rebound Edition',
     subtitle: 'Chestnut Calfskin, Ultra-Slim',
     baseBible: 'CSB Thinline Reference Bible',
-    baseCost: 12.90,
     description: 'The CSB Thinline is already a favorite for its portability. Our chestnut calfskin rebind keeps it slim while elevating the feel with premium materials and meticulous hand-finishing.',
     specs: {
       'Cover': 'Chestnut Calfskin',
@@ -109,7 +105,6 @@ const PRODUCTS = [
     title: 'Single Column Wide Margin — Rebound Edition',
     subtitle: 'Oxblood Goatskin, Premium',
     baseBible: 'NKJV Single Column Wide Margin',
-    baseCost: 16.00,
     description: 'The NKJV Single Column Wide Margin is a pastor\'s favorite. Our oxblood goatskin rebind complements the traditional feel with a rich, deep red cover that ages beautifully.',
     specs: {
       'Cover': 'Oxblood Goatskin',
@@ -134,7 +129,6 @@ const PRODUCTS = [
     title: 'Reference Bible — Rebound Edition',
     subtitle: 'Forest Green Calfskin',
     baseBible: 'NASB Reference Bible',
-    baseCost: 19.00,
     description: 'The NASB Reference Bible, known for its accuracy, wrapped in a distinctive forest green calfskin. A unique color that stands apart while maintaining classic sophistication.',
     specs: {
       'Cover': 'Forest Green Calfskin',
@@ -159,7 +153,6 @@ const PRODUCTS = [
     title: 'Maclaren Series — Rebound Edition',
     subtitle: 'Tan Goatskin, Large Print',
     baseBible: 'KJV Maclaren Series Large Print',
-    baseCost: 21.00,
     description: 'The Maclaren Series from KJV is beloved for its traditional styling and large, readable type. Our tan goatskin rebind honors that tradition with materials that could last centuries.',
     specs: {
       'Cover': 'Tan Goatskin (English Grain)',
@@ -184,7 +177,6 @@ const PRODUCTS = [
     title: 'Popular Text — Rebound Edition',
     subtitle: 'Gray Goatskin, Academic',
     baseBible: 'NRSV Popular Text Bible',
-    baseCost: 15.00,
     description: 'The NRSV Popular Text, widely used in academic settings, rebound in a sophisticated gray goatskin. The neutral tone pairs well with any setting — from classroom to pulpit.',
     specs: {
       'Cover': 'Gray Goatskin',
@@ -209,7 +201,6 @@ const PRODUCTS = [
     title: 'Premium Church Bible — Rebound Edition',
     subtitle: 'Navy Calfskin, Value',
     baseBible: 'ESV Premium Church Bible (TruTone)',
-    baseCost: 12.90,
     description: 'The ESV Premium Church Bible offers incredible value as a base. Our navy calfskin rebind transforms this affordable foundation into a heirloom-quality Bible at an accessible price point.',
     specs: {
       'Cover': 'Navy Calfskin',
@@ -234,7 +225,6 @@ const PRODUCTS = [
     title: 'Filament-Enabled — Rebound Edition',
     subtitle: 'Brown Calfskin, Tech-Integrated',
     baseBible: 'NLT Filament Bible',
-    baseCost: 17.00,
     description: 'The NLT Filament Bible combines traditional text with modern digital tools. Our rebind preserves the Filament page design while upgrading the cover to a premium brown calfskin.',
     specs: {
       'Cover': 'Brown Calfskin',
@@ -259,7 +249,6 @@ const PRODUCTS = [
     title: 'Premium Gift Bible — Rebound Edition',
     subtitle: 'Cognac Calfskin, Gift Edition',
     baseBible: 'NIV Premium Gift Bible (Leathersoft)',
-    baseCost: 11.60,
     description: 'Starting with the affordable and widely available NIV Premium Gift Bible, our cognac calfskin rebind creates a stunning gift-ready Bible that looks far more expensive than its price suggests.',
     specs: {
       'Cover': 'Cognac Calfskin',
